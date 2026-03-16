@@ -1,6 +1,6 @@
 # Not_Found-404-Page-Using-Lottie-File
 
-
+### Create a 404 component usign lottie file
 ```jsx
 import Lottie from 'lottie-react'
 import lottie from "../assets/lotties/404error.json"
@@ -19,4 +19,12 @@ const {dummyInfo} = useContext(GlobalContext);
 }
 
 export default NotFoundpage
+```
+### Set that in route page
+```jsx
+// Not Found Page Route
+    {
+        path: "*",
+        element: <NotFoundpage />,
+    },
 ```
