@@ -20,7 +20,7 @@ const {dummyInfo} = useContext(GlobalContext);
 
 export default NotFoundpage
 ```
-### Set that in route page
+### Set that in route page For showing 
 ```jsx
 // Not Found Page Route
     {
